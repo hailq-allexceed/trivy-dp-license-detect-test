@@ -1,0 +1,8 @@
+# This is a Gradle generated file for dependency locking.
+# Manual edits can break the build and are not advised.
+# This file is expected to be part of source control.
+com.oracle.database.jdbc:ojdbc8:21.7.0.0=compileClasspath,runtimeClasspath
+mysql:mysql-connector-java:8.0.28=compileClasspath,runtimeClasspath
+org.apache.logging.log4j:log4j-core:2.14.1=compileClasspath,runtimeClasspath
+org.hibernate:hibernate-core:5.6.15.Final=compileClasspath,runtimeClasspath
+empty=annotationProcessor,testAnnotationProcessor
