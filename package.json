@@ -1,0 +1,12 @@
+{
+  "name": "12-root-shadows-subdir",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "dependencies": {
+    "lodash": "4.17.15",
+    "mupdf": "1.28.0",
+    "webextension-polyfill": "0.10.0",
+    "saxon-js": "2.7.0"
+  }
+}
