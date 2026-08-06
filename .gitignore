@@ -1,0 +1,6 @@
+# vendor/ is intentionally NOT ignored — this fixture represents a project
+# that committed vendor/, matching how Trivy would see it after a real clone
+# with composer.lock present (vendor itself isn't required for Trivy license
+# detection — composer.lock already embeds license fields — but keeping it
+# out of .gitignore documents that this fixture is the "everything present"
+# baseline, contrasted with case 08 which has neither lock nor vendor).

@@ -1,0 +1,17 @@
+{
+    "name": "fixture/07-composer-with-lock",
+    "description": "Trivy auto-detect fixture — composer WITH lock",
+    "type": "project",
+    "authors": [
+        {
+            "name": "Le Quoc Hai",
+            "email": "lequochai26@gmail.com"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "5.2.16",
+        "drupal/core": "10.6.15",
+        "smarty/smarty": "5.8.4"
+    },
+    "license": ["proprietary"]
+}
