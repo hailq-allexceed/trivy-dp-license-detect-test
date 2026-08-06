@@ -1,0 +1,9 @@
+{
+  "name": "16-action-fails-bad-dependency",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "lodash": "4.17.15",
+    "totally-fake-nonexistent-pkg-xyz": "99.99.99"
+  }
+}
