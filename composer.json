@@ -1,0 +1,16 @@
+{
+    "name": "fixture/08-composer-missing-lock",
+    "description": "Trivy auto-detect fixture — composer MISSING lock",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "phpmailer/phpmailer": "5.2.16",
+        "drupal/core": "10.6.15",
+        "smarty/smarty": "5.8.4"
+    },
+    "config": {
+        "platform": {
+            "ext-gd": "8.5"
+        }
+    }
+}
